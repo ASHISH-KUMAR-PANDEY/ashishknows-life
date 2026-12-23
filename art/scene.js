@@ -186,7 +186,7 @@ function buildGym() {
     pane(P, -3.34, 3.55, 4.3, 2.78);
     P.layer(rect(2.0, 3.44, 5.45, 2.35, .06), '#425549', { depth: .9, rim: .7 });
     P.layer(rect(2.24, 3.68, 4.97, 1.88, .06), '#6b7858', { depth: .47 });
-    ink(P, 'THE LONG REP', 4.72, 4.78, .59, color.pale);
+    ink(P, 'ASHISH PANDEY', 4.72, 4.78, .51, color.pale);
     ink(P, 'TRAINING ROOM', 4.70, 4.14, .25, '#d1bc8b');
   }, { yaw: .02, res: .74, level: true });
   backWall.group.position.y = -.065;
@@ -1289,7 +1289,7 @@ H.onRestart(() => { clock = 0; });
 H.onStep(animate);
 H.start();
 document.documentElement.dataset.pose = poseKey;
-window.longRepCapture = {
+window.workoutCapture = {
   duration: continuous ? workoutTiming.end : sceneLength,
   timing: continuous ? workoutTiming : undefined,
   settle: 2.4,
